@@ -14,4 +14,5 @@
  * All work is done due Saturday _12.9.2020_
 
 ### Retrospective
-> _(update later..)_
+ - Learned basic HTML, CSS, and Django framework for web-applications and can bring it for further projects iteration.  
+ - Improve Git and Github-management skill.

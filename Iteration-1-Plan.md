@@ -3,7 +3,10 @@
  * Know how to use Project task board for project iteration
 
 ### Features to implement  
-> _(update later..)_
+ 1. Poll/survey questions are multiple choice.  
+ 2. Users can select a poll and choose a choice.  
+ 3. Every poll has publication date when they published.  
+ 4. Users can see the results of polls they participated.  
 
 ### Acceptance Criteria  
  * Visitor can select a poll and their submit counted correctly

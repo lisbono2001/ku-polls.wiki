@@ -16,4 +16,6 @@ The objective of this iteration is to improve the navigation and page layout, an
  * Pass all unit tests and interactive tests.
 
 ### Retrospective
-_update later_
+ * Improved HTML and CSS skills that will be very useful for others project.
+ * Know how to deal with Django framework and HTML files.
+ * Know how to use python-decouple to read data from .env file.

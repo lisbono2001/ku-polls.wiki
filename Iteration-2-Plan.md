@@ -17,5 +17,5 @@ The objective of this iteration is to improve the navigation and page layout, an
 
 ### Retrospective
  * Improved HTML and CSS skills that will be very useful for others project.
- * Know how to deal with Django framework and HTML files.
+ * Improve skill about Django framework and HTML files.
  * Know how to use python-decouple to read data from .env file.
